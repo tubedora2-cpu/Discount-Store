@@ -1,0 +1,6 @@
+{
+  "name": "Discount Store",
+  "description": "Flagship direct-to-consumer discount storefront featuring curated studio hardware, audio, workspace, and carry essentials with a full admin control panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
